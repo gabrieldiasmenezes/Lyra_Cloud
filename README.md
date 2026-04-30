@@ -51,9 +51,3 @@ You can run locally using Gradle and a local Postgres instance. Configure `SPRIN
 - The `Dockerfile` builds the project using the Gradle image, then copies the generated jar to a lightweight JRE base image.
 - The `docker-compose.yml` uses a healthcheck for Postgres and waits for it before starting the app.
 
-If you want, I can:
-- add a `Makefile`/PowerShell helper scripts for common tasks,
-- configure CI pipeline to build and push Docker images to a registry,
-- add `flyway` migrations for DB schema initialization.
-
-What should I do next?
